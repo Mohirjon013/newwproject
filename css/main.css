@@ -1,0 +1,22 @@
+
+*{
+    margin: 0;
+    height: 0;
+}
+
+.wrapper{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.card{
+    width: 100px;
+    padding: 20px;
+    background-color: bisque;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card:nth-child(1){
+    background-color: green;
+}
